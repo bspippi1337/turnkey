@@ -1,0 +1,6 @@
+/dist/
+/bin/
+/stressless
+*.exe
+*.log
+.DS_Store
